@@ -1,0 +1,19 @@
+[project]
+name = "crewai-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "aakanksha mourya", email = "aakankshamourya2734@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "crewai[litellm,tools]>=1.15.52",
+]
+
+[project.scripts]
+crewai-agent = "crewai_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14.0"]
+build-backend = "uv_build"

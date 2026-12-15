@@ -1,0 +1,8 @@
+{
+  "agents": ["researcher", "writer"],
+  "tasks": [
+    {"name": "research_task", "description": "Research {topic}", "expected_output": "Key points about {topic}", "agent": "researcher"},
+    {"name": "writing_task", "description": "Write a blog post", "expected_output": "A markdown blog post", "agent": "writer", "context": ["research_task"], "markdown": true, "output_file": "blog.md"}
+  ],
+  "inputs": {"topic": "AI Agents"}
+}
